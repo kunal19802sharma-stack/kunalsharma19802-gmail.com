@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cafe Manager Pro",
+  "description": "Commercial cafe business management app with POS billing calculator, order tracking, payments, menu, customers, expenses, inventory, reports, receipts, and secure local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
